@@ -1,4 +1,4 @@
-const CACHE_NAME = 'rg-team-hub-github-2026-12-v2-links';
+const CACHE_NAME = 'rg-team-hub-github-2026-12-v3-install';
 const BASE = self.registration.scope;
 const ASSETS = [
   './','./index.html','./manifest.webmanifest',
