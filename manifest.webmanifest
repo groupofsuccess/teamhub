@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Team Hub — Rich Group",
+  "name": "Team Hub",
   "short_name": "Team Hub",
-  "description": "Pusat akses tujuh aplikasi Rich Group.",
+  "description": "Pusat akses tujuh aplikasi.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
