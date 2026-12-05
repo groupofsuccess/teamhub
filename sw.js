@@ -1,4 +1,4 @@
-const CACHE_NAME = 'rg-team-hub-github-2026-12-v4-sticky';
+const CACHE_NAME = 'rg-team-hub-github-2026-12-v5-safari';
 const BASE = self.registration.scope;
 const ASSETS = [
   './','./index.html','./manifest.webmanifest',
