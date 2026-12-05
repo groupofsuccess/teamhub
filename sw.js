@@ -1,4 +1,4 @@
-const CACHE_NAME = 'rg-team-hub-github-2026-12-v6-header-spacing';
+const CACHE_NAME = 'rg-team-hub-github-2026-12-v8-desktop-icon';
 const BASE = self.registration.scope;
 const ASSETS = [
   './','./index.html','./manifest.webmanifest',
